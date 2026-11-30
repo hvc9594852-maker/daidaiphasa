@@ -425,6 +425,8 @@ ARTICLES = POSTS + STORIES + GUIDES
 
 # hand-picked related reads (topic links), shown before the rotating "อ่านเรื่องอื่น" cards
 RELATED = {
+ 'goethe-a1-exam-thailand': ['where-to-learn-german','topik-exam-thailand','jlpt-exam-thailand'],
+ 'where-to-learn-german': ['goethe-a1-exam-thailand','where-to-learn-french','where-to-learn-english'],
  'sign-language-not-universal': ['thai-fingerspelling-chart','where-to-learn-thai-sign-language','braille-alphabet'],
  'thai-fingerspelling-chart': ['sign-language-not-universal','where-to-learn-thai-sign-language','origin-of-thai-tone-marks'],
  'where-to-learn-thai-sign-language': ['thai-fingerspelling-chart','sign-language-not-universal','braille-alphabet'],
